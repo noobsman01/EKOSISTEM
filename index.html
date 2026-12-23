@@ -1,0 +1,409 @@
+<!DOCTYPE html><html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Eksplorasi Ekosistem Sawah</title><style>body{margin:0;padding:12px;background:#6d411c;font:600 15px Nunito,system-ui,sans-serif;color:#1e293b}
+main,nav{max-width:760px;margin:0 auto}main{background:#fffdf7;border:10px solid #1d3f29;border-radius:24px;padding:16px;min-height:520px}
+.page-content{display:none}.page-content.active{display:block}h1,h2{color:#064e3b;margin:8px 0}
+button{font:700 14px Nunito,system-ui;border:0;border-radius:12px;padding:10px 14px;background:#047857;color:#fff;cursor:pointer}button:disabled{opacity:.4}
+.kotak{background:#ecfdf5;border:2px solid #6ee7b7;border-radius:14px;padding:10px;margin:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;align-items:end}.baris,nav{display:flex;gap:8px;flex-wrap:wrap}nav{justify-content:space-between;margin-top:10px}
+.kartu{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;background:#fef3c7;color:#064e3b;border:2px solid #f59e0b}big{font-size:34px}
+.pop{animation:pop .6s cubic-bezier(.3,1.5,.6,1) backwards}@keyframes pop{from{opacity:0;transform:scale(.3) translateY(30px)}}
+.sampul{text-align:center;padding:30px 0}.diorama{font-size:40px;background:linear-gradient(#bae6fd 55%,#4ade80 55%);border-radius:16px;padding:30px 0 10px;margin:16px 0}
+svg{width:100%}line{stroke:#94a3b8;stroke-width:3}line.on{stroke:#f59e0b;stroke-width:6}line.off{opacity:.2}rect{fill:#fef3c7;stroke:#d97706;stroke-width:2}
+table{width:100%;border-collapse:collapse}td,th{border:1px solid #a7f3d0;padding:5px}input,select,textarea{width:100%;box-sizing:border-box;font:inherit}
+#glossaryModal{position:fixed;inset:0;background:#0009;padding:20px;overflow:auto;z-index:50}[hidden]{display:none!important}</style></head><body><main><section id="page-0" class="page-content"><div class="sampul"><p>Materi IPAS Kelas V SD/MI</p><h1>Eksplorasi Ekosistem Sawah</h1><p>Tema: Mengenal Makhluk Hidup dan Lingkungan di Sekitar Kita</p><div class="diorama"><span>☀️</span><span>🛖</span><span>🌾</span><span>🦗</span><span>🐸</span><span>🌾</span></div><button onclick="go(1)">📖 Mulai Menjelajah</button></div></section><section id="page-intro" class="page-content"><h2>Yuk, Kenali Sawah Kita!</h2><p>Sawah adalah rumah bagi banyak makhluk hidup. Mereka hidup bersama air, tanah, udara, dan sinar matahari. Ketuk gambarnya!</p>
+<div class="alam"><svg viewBox="0 0 360 500" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="langit" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#38bdf8"/><stop offset="1" stop-color="#fef3c7"/></linearGradient><linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7dd3fc"/><stop offset="1" stop-color="#0369a1"/></linearGradient></defs><rect width="360" height="500" style="fill:url(#langit);stroke:none"/><circle class="sinar" cx="302" cy="55" r="44" fill="none" stroke="#fde047" stroke-width="14" stroke-dasharray="6 17"/><circle cx="302" cy="55" r="30" fill="#fde047"/><g transform="translate(90,55) scale(1)"><g class="awan" style="animation-duration:9s" fill="#fff"><ellipse rx="34" ry="13"/><circle cx="-12" cy="-7" r="14"/><circle cx="12" cy="-10" r="17"/></g></g><g transform="translate(210,105) scale(0.7)"><g class="awan" style="animation-duration:13s" fill="#fff"><ellipse rx="34" ry="13"/><circle cx="-12" cy="-7" r="14"/><circle cx="12" cy="-10" r="17"/></g></g><path fill="#5b7fa6" d="M-20 235L80 110L150 200L235 95L390 235Z"/><path fill="#fff" d="M80 110l-20 25 14-5 9 10 10-9 11 7ZM235 95l-24 27 16-5 10 11 9-10 16 7Z"/><path fill="#4d9f4a" d="M0 215Q70 165 160 215T360 195V500H0Z"/><path fill="#a3d65c" stroke="#8b5a2b" stroke-width="4" d="M-5 235Q90 213 180 235T365 229V505H-5Z"/><g transform="translate(12,262) scale(0.7)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(46,262) scale(0.7)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(80,262) scale(0.7)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(114,262) scale(0.7)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(148,262) scale(0.7)"><g class="padi" style="animation-delay:-0.3s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(182,262) scale(0.7)"><g class="padi" style="animation-delay:-0.0s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(216,262) scale(0.7)"><g class="padi" style="animation-delay:-1.8s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(250,262) scale(0.7)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(284,262) scale(0.7)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(318,262) scale(0.7)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(352,262) scale(0.7)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><path fill="#86c84a" stroke="#8b5a2b" stroke-width="4" d="M-5 283Q90 261 180 283T365 277V505H-5Z"/><g transform="translate(26,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(60,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(94,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(128,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(162,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-0.3s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(196,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-0.0s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(230,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-1.8s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(264,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(298,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(332,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(366,310) scale(0.7799999999999999)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><path fill="#b9e06a" stroke="#8b5a2b" stroke-width="4" d="M-5 331Q90 309 180 331T365 325V505H-5Z"/><g transform="translate(12,358) scale(0.86)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(46,358) scale(0.86)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(80,358) scale(0.86)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(114,358) scale(0.86)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(148,358) scale(0.86)"><g class="padi" style="animation-delay:-0.3s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(182,358) scale(0.86)"><g class="padi" style="animation-delay:-0.0s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(216,358) scale(0.86)"><g class="padi" style="animation-delay:-1.8s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(250,358) scale(0.86)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(284,358) scale(0.86)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(318,358) scale(0.86)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(352,358) scale(0.86)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><path fill="#74bb40" stroke="#8b5a2b" stroke-width="4" d="M-5 379Q90 357 180 379T365 373V505H-5Z"/><g transform="translate(26,406) scale(0.94)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(60,406) scale(0.94)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(94,406) scale(0.94)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(128,406) scale(0.94)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(162,406) scale(0.94)"><g class="padi" style="animation-delay:-0.3s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(196,406) scale(0.94)"><g class="padi" style="animation-delay:-0.0s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(230,406) scale(0.94)"><g class="padi" style="animation-delay:-1.8s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(264,406) scale(0.94)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(298,406) scale(0.94)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(332,406) scale(0.94)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(366,406) scale(0.94)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><path fill="#9fd255" stroke="#8b5a2b" stroke-width="4" d="M-5 427Q90 405 180 427T365 421V505H-5Z"/><g transform="translate(12,454) scale(1.02)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(46,454) scale(1.02)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(80,454) scale(1.02)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(114,454) scale(1.02)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(148,454) scale(1.02)"><g class="padi" style="animation-delay:-0.3s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(182,454) scale(1.02)"><g class="padi" style="animation-delay:-0.0s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(216,454) scale(1.02)"><g class="padi" style="animation-delay:-1.8s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(250,454) scale(1.02)"><g class="padi" style="animation-delay:-1.5s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(284,454) scale(1.02)"><g class="padi" style="animation-delay:-1.2s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(318,454) scale(1.02)"><g class="padi" style="animation-delay:-0.9s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><g transform="translate(352,454) scale(1.02)"><g class="padi" style="animation-delay:-0.6s"><path d="M0 0Q-2-10-9-14M0 0V-17M0 0Q2-10 9-14" stroke="#3f8f29" stroke-width="2.4" fill="none"/><path d="M-9-14l-2 4M0-17l1 5M9-14l2 4" stroke="#facc15" stroke-width="3.5" stroke-linecap="round"/></g></g><path fill="url(#air)" d="M205 232Q260 270 195 320T190 420Q200 470 150 505H290Q300 450 265 420T275 325Q300 265 218 232Z"/><path class="riak" style="animation-delay:-0.0s" d="M215 285q9-6 18 0t18 0" stroke="#fff" stroke-width="2.5" fill="none"/><path class="riak" style="animation-delay:-0.5s" d="M205 360q9-6 18 0t18 0" stroke="#fff" stroke-width="2.5" fill="none"/><path class="riak" style="animation-delay:-1.0s" d="M225 420q9-6 18 0t18 0" stroke="#fff" stroke-width="2.5" fill="none"/><path class="riak" style="animation-delay:-1.5s" d="M195 475q9-6 18 0t18 0" stroke="#fff" stroke-width="2.5" fill="none"/><g transform="translate(92,205)"><path fill="#92400e" d="M0 0h5v42H0zM45 0h5v42h-5z"/><path fill="#fde68a" d="M3 2h44v24H3z"/><path fill="#b45309" d="M-12 6L25-25L62 6Z"/><path fill="#78350f" d="M18 8h14v18H18z"/></g><path fill="#8b5a2b" d="M0 470Q90 450 160 478T360 462V500H0Z"/></svg><button class="obj" style="left:83.9%;top:11%;animation-delay:0.3s" onclick="buka3d('☀️','Matahari','Matahari adalah bagian dari ekosistem sawah.')"><i class="a putar">☀️</i><small>Matahari</small></button><button class="obj" style="left:48%;top:10%;animation-delay:0.5s" onclick="buka3d('☁️','Udara','Udara adalah bagian dari ekosistem sawah.')"><i class="a angin">☁️</i><small>Udara</small></button><button class="obj" style="left:18%;top:13%;animation-delay:0.7s" onclick="buka3d('🦅','Elang','Elang adalah bagian dari ekosistem sawah.')"><i class="a terbang">🦅</i><small>Elang</small></button><button class="obj" style="left:62%;top:28%;animation-delay:0.9s" onclick="buka3d('🦉','Burung Hantu','Burung Hantu adalah bagian dari ekosistem sawah.')"><i class="a goyang">🦉</i><small>Burung Hantu</small></button><button class="obj" style="left:34%;top:30%;animation-delay:1.1s" onclick="buka3d('🐦','Burung','Burung adalah bagian dari ekosistem sawah.')"><i class="a terbang">🐦</i><small>Burung</small></button><button class="obj" style="left:11%;top:40%;animation-delay:1.3s" onclick="buka3d('🌳','Pohon','Pohon adalah bagian dari ekosistem sawah.')"><i class="a goyang">🌳</i><small>Pohon</small></button><button class="obj" style="left:20%;top:62%;animation-delay:1.5s" onclick="buka3d('🌾','Padi','Padi adalah bagian dari ekosistem sawah.')"><i class="a goyang">🌾</i><small>Padi</small></button><button class="obj" style="left:42%;top:56%;animation-delay:1.7s" onclick="buka3d('🦗','Belalang','Belalang adalah bagian dari ekosistem sawah.')"><i class="a lompat">🦗</i><small>Belalang</small></button><button class="obj" style="left:85%;top:58%;animation-delay:1.9s" onclick="buka3d('🐭','Tikus','Tikus adalah bagian dari ekosistem sawah.')"><i class="a lompat">🐭</i><small>Tikus</small></button><button class="obj" style="left:67%;top:66%;animation-delay:2.1s" onclick="buka3d('🐸','Katak','Katak adalah bagian dari ekosistem sawah.')"><i class="a lompat">🐸</i><small>Katak</small></button><button class="obj" style="left:48%;top:75%;animation-delay:2.3s" onclick="buka3d('🐟','Ikan','Ikan adalah bagian dari ekosistem sawah.')"><i class="a rayap">🐟</i><small>Ikan</small></button><button class="obj" style="left:68%;top:82%;animation-delay:2.5s" onclick="buka3d('💧','Air','Air adalah bagian dari ekosistem sawah.')"><i class="a tetes">💧</i><small>Air</small></button><button class="obj" style="left:25%;top:83%;animation-delay:2.7s" onclick="buka3d('🐍','Ular','Ular adalah bagian dari ekosistem sawah.')"><i class="a rayap">🐍</i><small>Ular</small></button><button class="obj" style="left:9%;top:88%;animation-delay:2.9s" onclick="buka3d('🍄','Jamur','Jamur adalah bagian dari ekosistem sawah.')"><i class="a denyut">🍄</i><small>Jamur</small></button><button class="obj" style="left:87%;top:88%;animation-delay:3.1s" onclick="buka3d('🪨','Batu','Batu adalah bagian dari ekosistem sawah.')"><i class="a ">🪨</i><small>Batu</small></button><button class="obj" style="left:47%;top:92%;animation-delay:3.3s" onclick="buka3d('🟫','Tanah','Tanah adalah bagian dari ekosistem sawah.')"><i class="a ">🟫</i><small>Tanah</small></button></div></section>
+<section id="page-1" class="page-content"><h2>Apa Itu Ekosistem?</h2><p>Di sawah terdapat makhluk hidup (padi, rumput, belalang, katak, ular, burung) serta benda tak hidup (air, tanah, udara, sinar matahari). Semua saling berhubungan!</p><div class="border-l-4 kotak">“Ekosistem adalah hubungan timbal balik antara makhluk hidup dengan lingkungan tempat tinggalnya.”</div><div class="bg-amber-100 kotak">💡 Ayo ingat! <b>Biotik</b> berarti makhluk hidup, <b>abiotik</b> berarti benda tak hidup.</div><div class="baris"><button id="tab-biotik" onclick="tab(0)">🌿 Biotik</button><button id="tab-abiotik" onclick="tab(1)">💧 Abiotik</button></div><div id="componentGrid" class="grid"></div><div id="componentInfo" class="kotak">Klik salah satu kartu untuk melihat perannya.</div></section><section id="page-2" class="page-content"><h2>Tangga Rantai Makanan</h2><p>Klik setiap tingkat untuk melihat cara makannya.</p><div class="grid tangga"><button class="kartu pop" style="height:100px;animation-delay:0.0s" onclick="showRoleDetail('padi')"><big>🌾</big>Padi<small>Produsen</small></button><button class="kartu pop" style="height:114px;animation-delay:0.12s" onclick="showRoleDetail('belalang')"><big>🦗</big>Belalang<small>Konsumen I</small></button><button class="kartu pop" style="height:128px;animation-delay:0.24s" onclick="showRoleDetail('katak')"><big>🐸</big>Katak<small>Konsumen II</small></button><button class="kartu pop" style="height:142px;animation-delay:0.36s" onclick="showRoleDetail('ular')"><big>🐍</big>Ular<small>Konsumen III</small></button><button class="kartu pop" style="height:156px;animation-delay:0.48s" onclick="showRoleDetail('elang')"><big>🦅</big>Elang<small>Konsumen IV</small></button></div><div id="roleDetailBox" class="kotak">Pilih salah satu tangga.</div><div class="grid"><div class="kotak"><b>Produsen</b><br>Membuat makanan sendiri (padi, rumput).</div><div class="kotak"><b>Konsumen</b><br>Memakan organisme lain.</div><button class="kartu" onclick="showRoleDetail('pengurai')">🍄 Pengurai (klik)<small>Jamur dan bakteri</small></button></div></section><section id="page-3" class="page-content"><h2>Jaring-Jaring Makanan</h2><p>Klik makhluk hidup untuk menyorot hubungannya.</p><svg viewBox="0 0 600 305"><defs><marker id="p" markerWidth="5" markerHeight="5" refX="4" refY="2.5" orient="auto"><path d="M0 0L5 2.5L0 5Z"/></marker></defs><line data-a="padi" data-b="belalang" x1="300" y1="275" x2="181.2" y2="224.6" marker-end="url(#p)"/><line data-a="padi" data-b="tikus" x1="300" y1="275" x2="418.8" y2="224.6" marker-end="url(#p)"/><line data-a="belalang" data-b="katak" x1="135" y1="205" x2="253.8" y2="158.2" marker-end="url(#p)"/><line data-a="katak" data-b="ular" x1="300" y1="140" x2="177.60000000000002" y2="114.8" marker-end="url(#p)"/><line data-a="katak" data-b="elang" x1="300" y1="140" x2="231.60000000000002" y2="64.4" marker-end="url(#p)"/><line data-a="tikus" data-b="ular" x1="465" y1="205" x2="223.8" y2="133.0" marker-end="url(#p)"/><line data-a="tikus" data-b="burungHantu" x1="465" y1="205" x2="439.8" y2="89.80000000000001" marker-end="url(#p)"/><line data-a="ular" data-b="elang" x1="130" y1="105" x2="184.0" y2="54.6" marker-end="url(#p)"/><g class="food-web-node" transform="translate(300,275)" onclick="selectFoodWebNode('padi')"><rect x="-64" y="-21" width="128" height="42" rx="14"/><text y="5" text-anchor="middle">🌾 Padi</text></g><g class="food-web-node" transform="translate(135,205)" onclick="selectFoodWebNode('belalang')"><rect x="-64" y="-21" width="128" height="42" rx="14"/><text y="5" text-anchor="middle">🦗 Belalang</text></g><g class="food-web-node" transform="translate(465,205)" onclick="selectFoodWebNode('tikus')"><rect x="-64" y="-21" width="128" height="42" rx="14"/><text y="5" text-anchor="middle">🐭 Tikus</text></g><g class="food-web-node" transform="translate(300,140)" onclick="selectFoodWebNode('katak')"><rect x="-64" y="-21" width="128" height="42" rx="14"/><text y="5" text-anchor="middle">🐸 Katak</text></g><g class="food-web-node" transform="translate(130,105)" onclick="selectFoodWebNode('ular')"><rect x="-64" y="-21" width="128" height="42" rx="14"/><text y="5" text-anchor="middle">🐍 Ular</text></g><g class="food-web-node" transform="translate(205,35)" onclick="selectFoodWebNode('elang')"><rect x="-64" y="-21" width="128" height="42" rx="14"/><text y="5" text-anchor="middle">🦅 Elang</text></g><g class="food-web-node" transform="translate(430,45)" onclick="selectFoodWebNode('burungHantu')"><rect x="-64" y="-21" width="128" height="42" rx="14"/><text y="5" text-anchor="middle">🦉 Burung Hantu</text></g></svg><div id="foodWebInfo" class="kotak">Klik salah satu kotak.</div></section><section id="page-4" class="page-content"><h2>Menjaga Keseimbangan Alam</h2><div class="baris"><button id="btn-menjaga" onclick="imbang(0)">🌱 Cara Menjaga</button><button id="btn-gangguan" onclick="imbang(1)">⚠️ Gangguan</button></div><div id="panel-menjaga" class="grid"><div class="kotak">🗑️ Tidak membuang sampah sembarangan.</div><div class="kotak">🌊 Menjaga kebersihan sungai dan saluran air.</div><div class="kotak">🌿 Tidak merusak tumbuhan.</div><div class="kotak">🐦 Tidak memburu hewan sembarangan.</div><div class="kotak">💧 Menghemat penggunaan air.</div><div class="kotak">🌍 Menjaga kelestarian lingkungan.</div></div><div id="panel-gangguan" class="grid" hidden><div class="kotak">🧪 <b>Pestisida berlebihan</b><br>Meracuni organisme baik di sawah.</div><div class="kotak">🛍️ <b>Sampah di sawah</b><br>Mencemari tanah dan tanaman.</div><div class="kotak">🪓 <b>Penebangan pohon</b><br>Mengurangi tempat hidup hewan.</div><div class="kotak">🛢️ <b>Pencemaran air</b><br>Mengganggu kehidupan di air.</div></div><div class="bg-sky-100 kotak">✨ Tindakan kecil setiap hari memberi manfaat besar bagi alam kita!</div></section></main><nav><button id="prev" onclick="go(hal-1)">← Kembali</button><button onclick="ulang()">🔁</button><button onclick="glossaryModal.hidden=false">📖</button><b id="no" style="color:#fff;align-self:center"></b><button id="next" onclick="go(hal+1)">Lanjut →</button></nav><div id="glossaryModal" hidden><div class="grid"><div class="kotak"><b>Ekosistem</b><br>Hubungan antara makhluk hidup dan lingkungannya.</div><div class="kotak"><b>Biotik</b><br>Komponen berupa makhluk hidup.</div><div class="kotak"><b>Abiotik</b><br>Komponen berupa benda tak hidup.</div><div class="kotak"><b>Rantai makanan</b><br>Urutan makan dan dimakan.</div><div class="kotak"><b>Produsen</b><br>Makhluk hidup yang membuat makanan sendiri.</div><div class="kotak"><b>Konsumen</b><br>Memperoleh makanan dari organisme lain.</div><div class="kotak"><b>Pengurai</b><br>Menguraikan sisa makhluk hidup.</div><div class="kotak"><b>Jaring-jaring makanan</b><br>Gabungan rantai makanan yang saling berhubungan.</div></div><button onclick="glossaryModal.hidden=true">✕ Tutup</button></div><script>let hal=0;const $=i=>document.getElementById(i);
+function go(n){hal=Math.max(0,Math.min(5,n));document.querySelectorAll('.page-content').forEach((e,i)=>e.classList.toggle('active',i===hal));$('prev').disabled=!hal;$('next').disabled=hal===5;$('no').textContent=hal?'Hal '+hal+' dari 5':'Sampul'}
+function ulang(){const e=document.querySelectorAll('.page-content')[hal];e.classList.remove('active');void e.offsetWidth;e.classList.add('active')}
+const K=[[['🌾','Padi','Tumbuhan utama di sawah, sebagai produsen.'],['🌿','Rumput','Sumber makanan serangga di pematang.'],['🦗','Belalang','Pemakan tumbuhan (konsumen I).'],['🐸','Katak','Pemakan serangga seperti belalang.'],['🐍','Ular','Pemangsa katak dan tikus.'],['🐦','Burung','Membantu mengendalikan serangga.'],['🍄','Jamur','Pengurai sisa makhluk hidup.']],[['💧','Air','Dibutuhkan padi dan hewan air.'],['🟫','Tanah','Tempat tumbuh padi dan habitat cacing.'],['💨','Udara','Untuk bernapas.'],['☀️','Sinar Matahari','Sumber energi fotosintesis.'],['🪨','Batu','Benda tak hidup di sungai atau pematang.']]];
+function tab(t){$('componentGrid').innerHTML='';K[t].forEach(([i,n,d],x)=>{const b=document.createElement('button');b.className='kartu pop';b.style.animationDelay=x*.08+'s';b.innerHTML='<big>'+i+'</big>'+n;b.onclick=()=>{$('componentInfo').textContent=i+' '+n+': '+d;buka3d(i,n,d,{Padi:'padi',Belalang:'belalang',Katak:'katak',Ular:'ular',Jamur:'pengurai'}[n])};$('componentGrid').appendChild(b)})}
+const R={padi:'🌾 Padi (produsen): membuat makanan sendiri lewat fotosintesis.',belalang:'🦗 Belalang (konsumen I): memakan daun dan batang padi.',katak:'🐸 Katak (konsumen II): memangsa belalang.',ular:'🐍 Ular (konsumen III): memakan katak dan tikus.',elang:'🦅 Elang (konsumen IV, puncak): dapat memakan ular.',pengurai:'🍄 Jamur dan bakteri menguraikan sisa makhluk hidup menjadi zat hara.'};
+function showRoleDetail(k){$('roleDetailBox').textContent=R[k]}
+const J={padi:'Padi dimakan Belalang dan Tikus.',belalang:'Belalang memakan Padi, lalu dimakan Katak.',tikus:'Tikus memakan Padi, lalu dimakan Ular atau Burung Hantu.',katak:'Katak memakan Belalang, lalu dimakan Ular atau Elang.',ular:'Ular memakan Katak dan Tikus, lalu dimakan Elang.',elang:'Elang memakan Katak dan Ular.',burungHantu:'Burung Hantu memangsa Tikus di malam hari.'};
+function selectFoodWebNode(k){document.querySelectorAll('line').forEach(l=>{const y=l.dataset.a===k||l.dataset.b===k;l.setAttribute('class',y?'on':'off')});$('foodWebInfo').textContent=J[k]}
+function imbang(g){$('panel-menjaga').hidden=!!g;$('panel-gangguan').hidden=!g}
+tab(0);go(0);</script><!-- ===== TAMBAHAN ANIMASI (tempel tepat sebelum <style>
+/* ukuran halaman ebook: rasio A5 tegak */
+body{height:100vh;height:100dvh;box-sizing:border-box;padding:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;font-size:14px}
+main{width:min(100%,600px,calc((100vh - 116px)*.707));width:min(100%,600px,calc((100dvh - 116px)*.707));aspect-ratio:148/210;min-height:0;box-sizing:border-box;overflow-y:auto;border-width:6px;border-radius:6px 16px 16px 6px;padding:14px;flex:none}
+nav{width:100%;max-width:600px;justify-content:center;gap:6px}nav button{padding:8px 10px;font-size:12px}
+h1{font-size:24px}h2{font-size:19px}.kotak{padding:8px;margin:6px 0}
+#componentGrid,.tangga{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:6px}
+.tangga{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kartu{padding:8px 2px;font-size:11px;border-radius:14px;overflow-wrap:anywhere}.kartu big{width:40px;height:40px;font-size:25px}.kartu small{font-size:8px}
+#page-2 .arena{margin-top:8px}
+</style>
+<script>{const lama=go;go=n=>{lama(n);document.querySelector("main").scrollTop=0}}</script><style>
+/* ukuran penuh layar */
+body{font-size:17px;padding:6px}
+main{width:min(100%,820px);aspect-ratio:auto;flex:1;min-height:0;padding:16px;border-width:5px}
+nav{max-width:820px;flex-wrap:nowrap;justify-content:space-between;margin-top:6px}nav button{font-size:14px;padding:11px 10px}nav b{font-size:12px;text-align:center}
+h1{font-size:34px}h2{font-size:25px}button{font-size:16px}
+#componentGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.tangga{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.kartu{font-size:15px}.kartu big{width:68px;height:68px;font-size:44px}.kartu small{font-size:11px}
+.sampul .diorama{font-size:52px}svg text{font-size:19px}
+#lembar{position:fixed;z-index:80;pointer-events:none;border-radius:12px;background:linear-gradient(90deg,#d9c9a5,#fffdf5 25%,#f3e8cc);box-shadow:0 0 35px #0008;backface-visibility:hidden}
+</style>
+<script>
+{
+  const buku = document.querySelector('main'), lama = go;
+  go = n => {
+    const tujuan = Math.max(0, Math.min(5, n)), maju = tujuan > hal;
+    if (tujuan === hal) return;
+    lama(n);
+    document.getElementById('lembar')?.remove();
+    const r = buku.getBoundingClientRect(), l = document.createElement('div');
+    l.id = 'lembar';
+    l.style.cssText = `left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px;transform-origin:${maju ? 'left' : 'right'} center`;
+    document.body.appendChild(l);
+    l.animate([{transform:'perspective(1400px) rotateY(0deg)'},{transform:`perspective(1400px) rotateY(${maju ? -110 : 110}deg)`}],
+      {duration:1100, easing:'cubic-bezier(.6,0,.4,1)', fill:'forwards'}).onfinish = () => l.remove();
+  };
+  // geser jari untuk ganti halaman
+  let x = 0, y = 0;
+  buku.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, {passive:true});
+  buku.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) go(hal + (dx < 0 ? 1 : -1));
+  });
+}
+</script>
+<style>
+.alam{position:relative;height:max(430px,58vh);border-radius:18px;overflow:hidden;background:linear-gradient(#bae6fd,#e0f2fe);border:3px solid #047857}
+.alam svg{position:absolute;inset:0;width:100%;height:100%}
+.alam .obj{position:absolute;translate:-50% -50%;background:none;padding:0;display:flex;flex-direction:column;align-items:center;font-size:36px;animation:pop .6s backwards}
+.alam small{font-size:10px;color:#064e3b;background:#fffd;border-radius:8px;padding:1px 5px;white-space:nowrap}
+</style>
+<script>
+{
+  const BIO = [['🌾','Padi','Tanaman utama di sawah. Padi membuat makanannya sendiri (produsen) dan menjadi makanan belalang serta tikus.','padi'],
+    ['🌳','Pohon','Menghasilkan oksigen, memberi keteduhan, menahan tanah, dan menjadi tempat burung bersarang.'],
+    ['🌿','Rumput','Tumbuh di pematang dan menjadi makanan serangga.'],['🦗','Belalang','Memakan daun padi (konsumen I) dan dimangsa katak.','belalang'],
+    ['🐭','Tikus','Memakan padi dan dimangsa ular atau burung hantu.','tikus'],['🐸','Katak','Memakan belalang (konsumen II) dan membantu mengendalikan serangga.','katak'],
+    ['🐟','Ikan','Hidup di air sawah dan memakan jentik nyamuk serta tumbuhan air kecil.'],['🐍','Ular','Memangsa katak dan tikus (konsumen III).','ular'],
+    ['🐦','Burung','Sebagian memakan serangga, sebagian memakan biji padi.'],['🦅','Elang','Pemangsa puncak yang dapat memakan ular dan katak.','elang'],
+    ['🦉','Burung Hantu','Berburu tikus pada malam hari sehingga membantu petani.','burungHantu'],['🍄','Jamur','Pengurai sisa makhluk hidup menjadi zat hara.','pengurai']];
+  const ABIO = [['☀️','Matahari','Sumber energi bagi padi dan tumbuhan lain untuk berfotosintesis.'],
+    ['💨','Udara','Menyediakan oksigen untuk bernapas dan karbon dioksida untuk fotosintesis.'],
+    ['💧','Air','Dibutuhkan padi untuk tumbuh dan menjadi tempat hidup ikan.'],
+    ['🟫','Tanah','Tempat akar padi tumbuh, sumber zat hara, dan rumah bagi cacing.'],
+    ['🪨','Batu','Menahan tepi saluran air dan menjadi tempat berlindung hewan kecil.']];
+  const grid = document.getElementById('componentGrid'), info = document.getElementById('componentInfo');
+  grid.replaceChildren();
+  document.getElementById('tab-biotik').parentElement.remove();
+  [['Biotik (makhluk hidup)', BIO], ['Abiotik (benda tak hidup)', ABIO]].forEach(([judul, daftar]) => {
+    const h = document.createElement('h3');
+    h.textContent = judul; h.style.cssText = 'grid-column:1/-1;margin:8px 0 0';
+    grid.appendChild(h);
+    daftar.forEach(([ikon, nama, teks, adegan], i) => {
+      const b = document.createElement('button');
+      b.className = 'kartu pop'; b.style.animationDelay = i * .15 + 's';
+      b.innerHTML = `<big><i class="a">${ikon}</i></big>${nama}`;
+      b.onclick = () => { info.textContent = `${ikon} ${nama}: ${teks}`; buka3d(ikon, nama, teks, adegan); };
+      grid.appendChild(b);
+    });
+  });
+  // ketukan pada gambar ekosistem memakai penjelasan yang sama
+  document.querySelectorAll('.alam .obj').forEach(o => {
+    const item = [...BIO, ...ABIO].find(x => x[1] === o.querySelector('small').textContent);
+    o.removeAttribute('onclick');
+    o.onclick = () => buka3d(item[0], item[1], item[2], item[3]);
+  });
+  window.DAFTAR = [...BIO, ...ABIO].map(x => x[1]);
+}
+</script>
+<style>
+.alam{height:max(500px,66vh);border:6px solid #92400e;box-shadow:0 8px 20px #0005,inset 0 0 0 3px #fde68a}
+.alam .obj i{filter:drop-shadow(0 5px 3px #0007);font-size:40px}
+.alam small{font-weight:800;border:1.5px solid #047857;background:#fff}
+.awan{animation:awan 9s ease-in-out infinite alternate}@keyframes awan{from{transform:translateX(-25px)}to{transform:translateX(35px)}}
+.padi{animation:ayun 2.6s ease-in-out infinite alternate}@keyframes ayun{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.sinar{transform-origin:302px 55px;animation:putar 14s linear infinite}
+.riak{animation:riak 2s ease-in-out infinite alternate}@keyframes riak{from{transform:translateX(-7px);opacity:.3}to{transform:translateX(7px);opacity:1}}
+</style>
+</body>) ===== -->
+<style>
+#page-0.active{animation:pgZoom .9s ease both}
+#page-1.active{animation:pgGeser .9s ease both}
+#page-2.active{animation:pgJatuh .9s cubic-bezier(.3,1.4,.6,1) both}
+#page-3.active{animation:pgBulat 1.1s ease both}
+#page-4.active{animation:pgBalik .9s ease both}
+#page-5.active{animation:pgAyun 1s ease both;transform-origin:top center}
+@keyframes pgZoom{from{opacity:0;transform:scale(.6) rotate(-4deg)}}
+@keyframes pgGeser{from{opacity:0;transform:translateX(-70px)}}
+@keyframes pgJatuh{from{opacity:0;transform:translateY(-70px)}}
+@keyframes pgBulat{from{clip-path:circle(0 at 50% 50%)}to{clip-path:circle(120% at 50% 50%)}}
+@keyframes pgBalik{from{opacity:0;transform:perspective(900px) rotateX(55deg)}}
+@keyframes pgAyun{0%{opacity:0;transform:rotate(-5deg)}40%{opacity:1;transform:rotate(3deg)}70%{transform:rotate(-1deg)}}
+.food-web-node{cursor:pointer}
+.arena{text-align:left;position:relative;height:150px;margin-top:12px;overflow:hidden;border-radius:16px;border:2px solid #6ee7b7;background:linear-gradient(#bae6fd 0 68%,#4ade80 68%)}
+.aktor{position:absolute;font-size:44px;line-height:1;transform:translate(-50%,-50%);z-index:2}
+.teks{position:absolute;left:8px;top:6px;right:8px;font:700 12px Nunito,sans-serif;color:#064e3b;z-index:3}
+.lidah{position:absolute;height:8px;background:#f472b6;border-radius:8px;top:96px;right:30%;width:0}
+#panggung{position:fixed;inset:0;background:#000b;z-index:60;display:flex;align-items:center;justify-content:center;padding:12px}
+.bingkai{background:#fffdf7;border-radius:20px;padding:12px;width:100%;max-width:440px;max-height:95vh;overflow:auto;text-align:center}
+.bingkai h2{margin:0}.bingkai p{margin:6px 0}
+.ruang3d{perspective:600px;height:170px;background:radial-gradient(ellipse at 50% 92%,#0004 0 22%,transparent 45%),linear-gradient(#e0f2fe,#dcfce7);border-radius:16px}
+.model{position:relative;height:100%;transform-style:preserve-3d;animation:muncul .8s cubic-bezier(.3,1.5,.6,1),putar3d 3s .8s ease-in-out infinite alternate}
+.model span{position:absolute;left:0;right:0;top:20px;font-size:110px;line-height:1.15}
+@keyframes muncul{from{transform:scale(.1) rotateY(-360deg)}to{transform:rotateY(-35deg)}}
+@keyframes putar3d{from{transform:rotateY(-35deg)}to{transform:rotateY(35deg) translateY(-8px)}}
+</style>
+<script>
+(() => {
+  // hapus efek hover lama yang membuat kotak jaring makanan berpindah
+  for (const sh of document.styleSheets) {
+    try { for (let i = sh.cssRules.length - 1; i >= 0; i--) if (sh.cssRules[i].selectorText === '.food-web-node:hover') sh.deleteRule(i); } catch (e) {}
+  }
+  const jeda = ms => new Promise(r => setTimeout(r, ms));
+  const gerak = (el, frames, ms, extra) => el.animate(frames, {duration:ms, fill:'forwards', easing:'ease-in-out', ...extra}).finished;
+
+  /* ---------- Adegan memangsa ---------- */
+  const P = document.createElement('div');
+  P.id = 'panggung'; P.hidden = true;
+  P.innerHTML = '<div class="bingkai"><h2></h2><div class="ruang3d"><div class="model"></div></div><p></p><div class="arena"></div><button id="lagi">🔁 Ulangi</button> <button id="tutup">✕ Tutup</button></div>';
+  document.body.appendChild(P);
+  const q = s => P.querySelector(s);
+  let terakhir;
+  window.buka3d = (ikon, nama, info, adeganNya) => {
+    terakhir = [ikon, nama, info, adeganNya];
+    P.hidden = false;
+    q('h2').textContent = nama;
+    q('p').textContent = info;
+    const m = document.createElement('div');
+    m.className = 'model';
+    // lapisan bertumpuk memberi kesan tebal 3D
+    for (let i = 13; i >= 0; i--) {
+      const t = document.createElement('span');
+      t.textContent = ikon;
+      t.style.transform = `translateZ(${-i * 2.5}px)`;
+      if (i) t.style.filter = 'brightness(.55)';
+      m.appendChild(t);
+    }
+    q('.model').replaceWith(m);
+    const a = q('.arena');
+    a.hidden = !adeganNya;
+    a.style.filter = '';
+    a.replaceChildren();
+    if (adeganNya) adegan(a, adeganNya);
+  };
+  q('#tutup').onclick = () => { P.hidden = true; q('.arena').replaceChildren(); };
+  q('#lagi').onclick = () => buka3d(...terakhir);
+
+  async function adegan(arena, siapa) {
+    const lapis = document.createElement('div');   // satu lapisan per adegan agar tidak tumpang tindih
+    lapis.style.cssText = 'position:absolute;inset:0';
+    lapis.innerHTML = '<div class="teks"></div>';
+    arena.replaceChildren(lapis);
+    const teks = t => lapis.firstChild.textContent = t;
+    const aktor = (ikon, x, y) => {
+      const el = document.createElement('div');
+      el.className = 'aktor';
+      el.textContent = ikon;
+      el.style.left = x + '%';
+      el.style.top = y + 'px';
+      lapis.appendChild(el);
+      return el;
+    };
+    const habis = el => gerak(el, [{opacity:1},{opacity:0, transform:'translate(-50%,-50%) scale(.1) rotate(90deg)'}], 450);
+    const kunyah = el => gerak(el, [{scale:'1'},{scale:'1.35 .75'},{scale:'1'}], 280, {iterations:3});
+
+    if (siapa === 'padi') {
+      teks('Padi membuat makanannya sendiri dengan bantuan sinar matahari.');
+      const m = aktor('☀️', 80, 50), p = aktor('🌾', 35, 100);
+      gerak(m, [{rotate:'0deg'},{rotate:'360deg'}], 2000);
+      gerak(p, [{scale:'.6'},{scale:'1.4'}], 1800);
+    } else if (siapa === 'belalang' || siapa === 'tikus') {
+      const nama = siapa === 'tikus' ? 'Tikus' : 'Belalang';
+      teks(nama + ' mendekati padi...');
+      const p = aktor('🌾', 22, 100), h = aktor(siapa === 'tikus' ? '🐭' : '🦗', 80, 105);
+      await gerak(h, [{left:'80%',top:'105px'},{left:'58%',top:'55px'},{left:'46%',top:'105px'},{left:'38%',top:'65px'},{left:'30%',top:'100px'}], 1300);
+      teks('Kres, kres! ' + nama + ' memakan padi.');
+      await kunyah(h);
+      habis(p);
+    } else if (siapa === 'katak') {
+      teks('Katak mengintai belalang...');
+      const b = aktor('🦗', 22, 100), k = aktor('🐸', 76, 100);
+      const l = document.createElement('div');
+      l.className = 'lidah';
+      lapis.appendChild(l);
+      await jeda(700);
+      teks('Slurp! Lidah katak menangkap belalang.');
+      await gerak(l, [{width:'0%'},{width:'50%'}], 220);
+      gerak(l, [{width:'50%'},{width:'0%'}], 450);
+      await gerak(b, [{left:'22%'},{left:'74%'}], 450);
+      habis(b);
+      await kunyah(k);
+    } else if (siapa === 'ular') {
+      teks('Ular merayap pelan mendekati katak...');
+      const k = aktor('🐸', 20, 100), u = aktor('🐍', 85, 105);
+      await gerak(u, [0,1,2,3,4,5,6].map(i => ({left:(85 - i * 7) + '%', top:(i % 2 ? 92 : 114) + 'px'})), 1600);
+      teks('Hap! Ular menerkam katak.');
+      await gerak(u, [{left:'43%',top:'105px'},{left:'32%',top:'45px'},{left:'20%',top:'100px'}], 450);
+      habis(k);
+      await kunyah(u);
+    } else if (siapa === 'elang' || siapa === 'burungHantu') {
+      const malam = siapa === 'burungHantu';
+      const nama = malam ? 'Burung hantu' : 'Elang';
+      const mangsa = malam ? '🐭' : '🐍';
+      if (malam) arena.style.filter = 'brightness(.75)';
+      teks(nama + ' mengintai dari atas...');
+      const m = aktor(mangsa, 45, 112), e = aktor(malam ? '🦉' : '🦅', 90, 42);
+      await gerak(e, [{left:'90%'},{left:'72%',top:'32px'},{left:'80%',top:'42px'}], 900);
+      teks('Wuuush! ' + nama + ' menyambar mangsanya.');
+      await gerak(e, [{left:'80%',top:'42px'},{left:'45%',top:'90px'}], 450, {easing:'ease-in'});
+      gerak(m, [{left:'45%',top:'112px'},{left:'-12%',top:'45px'}], 1100);
+      await gerak(e, [{left:'45%',top:'90px'},{left:'-12%',top:'20px'}], 1100);
+    } else {
+      teks('Jamur menguraikan daun mati menjadi penyubur tanah.');
+      const d = aktor('🍂', 45, 105), j = aktor('🍄', 62, 105);
+      gerak(j, [{scale:'.4'},{scale:'1.3'}], 1800);
+      await gerak(d, [{opacity:1},{opacity:0, scale:'.2'}], 1800);
+      aktor('🌱', 45, 100);
+    }
+  }
+  const HEWAN = {padi:['🌾','Padi'],belalang:['🦗','Belalang'],katak:['🐸','Katak'],ular:['🐍','Ular'],elang:['🦅','Elang'],tikus:['🐭','Tikus'],burungHantu:['🦉','Burung Hantu'],pengurai:['🍄','Jamur']};
+  const peran = window.showRoleDetail, jaring = window.selectFoodWebNode;
+  window.showRoleDetail = k => { peran(k); buka3d(...HEWAN[k], document.getElementById('roleDetailBox').textContent, k); };
+  window.selectFoodWebNode = k => { jaring(k); buka3d(...HEWAN[k], document.getElementById('foodWebInfo').textContent, k); };
+})();
+</script>
+<style>
+.kartu{border:0;border-radius:20px;padding:12px 6px;box-shadow:0 6px 0 #0003;background:linear-gradient(160deg,#fef9c3,#fdba74)}
+.kartu:nth-child(4n+2){background:linear-gradient(160deg,#dcfce7,#4ade80)}
+.kartu:nth-child(4n+3){background:linear-gradient(160deg,#e0f2fe,#7dd3fc)}
+.kartu:nth-child(4n){background:linear-gradient(160deg,#fce7f3,#f9a8d4)}
+.kartu:active{transform:translateY(4px);box-shadow:0 2px 0 #0003}
+.kartu big{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:#fffc;margin-bottom:6px}
+.a{display:inline-block;font-style:normal;animation:goyang 2s ease-in-out infinite;transform-origin:50% 100%}
+.lompat{animation-name:lompat;animation-duration:1.3s}.rayap{animation-name:rayap}.terbang{animation-name:terbang}
+.putar{animation:putar 6s linear infinite;transform-origin:50% 50%}.tetes{animation-name:tetes}.angin{animation-name:angin}.denyut{animation-name:denyut}
+@keyframes goyang{0%,100%{transform:rotate(-12deg)}50%{transform:rotate(12deg)}}
+@keyframes lompat{0%,100%{transform:translateY(0) scale(1.1,.9)}50%{transform:translateY(-14px) scale(.95,1.08)}}
+@keyframes rayap{0%,100%{transform:translateX(-9px) skewX(10deg)}50%{transform:translateX(9px) skewX(-10deg)}}
+@keyframes terbang{0%,100%{transform:translate(-8px,4px) rotate(-10deg)}50%{transform:translate(8px,-10px) rotate(10deg)}}
+@keyframes putar{to{transform:rotate(360deg)}}
+@keyframes tetes{0%{transform:translateY(-10px)}70%{transform:translateY(5px) scale(1.15,.85)}100%{transform:translateY(-10px)}}
+@keyframes angin{0%,100%{transform:translateX(-10px)}50%{transform:translateX(10px) scale(1.15)}}
+@keyframes denyut{50%{transform:scale(1.3)}}
+.page-content.active .food-web-node{animation:nyala .5s backwards}
+.page-content.active line{animation:nyala .8s 1.8s backwards}
+@keyframes nyala{from{opacity:0}}
+</style>
+<script>
+(() => {
+  const GERAK = {'🦗':'lompat','🐸':'lompat','🐭':'lompat','🐍':'rayap','🐦':'terbang','🦅':'terbang','🦉':'terbang','☀':'putar','🌍':'putar','💧':'tetes','🌊':'angin','💨':'angin','🍄':'denyut','🟫':'denyut','🪨':'denyut','💡':'denyut','✨':'denyut'};
+  const jenis = ikon => 'a ' + (GERAK[ikon.replace('\uFE0F','')] || '');
+  const bungkus = el => el.innerHTML = el.innerHTML.replace(/(?:\p{Extended_Pictographic}|🟫)\uFE0F?/gu, i => `<i class="${jenis(i)}">${i}</i>`);
+  document.querySelectorAll('.page-content .kotak,.diorama span,.tangga big,#glossaryModal .kotak').forEach(bungkus);
+  // setiap isi halaman muncul satu per satu
+  document.querySelectorAll('.page-content').forEach(hal => {
+    hal.querySelectorAll('h1,h2,p,.kotak,.diorama span,.tangga .kartu').forEach((el, i) => { el.classList.add('pop'); el.style.animationDelay = i * .25 + 's'; });
+    hal.querySelectorAll('.food-web-node').forEach((el, i) => el.style.animationDelay = .4 + i * .25 + 's');
+  });
+  const lama = window.tab;
+  window.tab = t => { lama(t); document.querySelectorAll('#componentGrid big').forEach(bungkus); };
+  tab(0);
+})();
+</script>
+<style>
+/* ukuran halaman ebook: rasio A5 tegak */
+body{height:100vh;height:100dvh;box-sizing:border-box;padding:8px;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:hidden;font-size:14px}
+main{width:min(100%,600px,calc((100vh - 116px)*.707));width:min(100%,600px,calc((100dvh - 116px)*.707));aspect-ratio:148/210;min-height:0;box-sizing:border-box;overflow-y:auto;border-width:6px;border-radius:6px 16px 16px 6px;padding:14px;flex:none}
+nav{width:100%;max-width:600px;justify-content:center;gap:6px}nav button{padding:8px 10px;font-size:12px}
+h1{font-size:24px}h2{font-size:19px}.kotak{padding:8px;margin:6px 0}
+#componentGrid,.tangga{grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:6px}
+.tangga{grid-template-columns:repeat(5,minmax(0,1fr))}
+.kartu{padding:8px 2px;font-size:11px;border-radius:14px;overflow-wrap:anywhere}.kartu big{width:40px;height:40px;font-size:25px}.kartu small{font-size:8px}
+#page-2 .arena{margin-top:8px}
+</style>
+<script>{const lama=go;go=n=>{lama(n);document.querySelector("main").scrollTop=0}}</script><style>
+/* ukuran penuh layar */
+body{font-size:17px;padding:6px}
+main{width:min(100%,820px);aspect-ratio:auto;flex:1;min-height:0;padding:16px;border-width:5px}
+nav{max-width:820px;flex-wrap:nowrap;justify-content:space-between;margin-top:6px}nav button{font-size:14px;padding:11px 10px}nav b{font-size:12px;text-align:center}
+h1{font-size:34px}h2{font-size:25px}button{font-size:16px}
+#componentGrid{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.tangga{grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.kartu{font-size:15px}.kartu big{width:68px;height:68px;font-size:44px}.kartu small{font-size:11px}
+.sampul .diorama{font-size:52px}svg text{font-size:19px}
+#lembar{position:fixed;z-index:80;pointer-events:none;border-radius:12px;background:linear-gradient(90deg,#d9c9a5,#fffdf5 25%,#f3e8cc);box-shadow:0 0 35px #0008;backface-visibility:hidden}
+</style>
+<script>
+{
+  const buku = document.querySelector('main'), lama = go;
+  go = n => {
+    const tujuan = Math.max(0, Math.min(5, n)), maju = tujuan > hal;
+    if (tujuan === hal) return;
+    lama(n);
+    document.getElementById('lembar')?.remove();
+    const r = buku.getBoundingClientRect(), l = document.createElement('div');
+    l.id = 'lembar';
+    l.style.cssText = `left:${r.left}px;top:${r.top}px;width:${r.width}px;height:${r.height}px;transform-origin:${maju ? 'left' : 'right'} center`;
+    document.body.appendChild(l);
+    l.animate([{transform:'perspective(1400px) rotateY(0deg)'},{transform:`perspective(1400px) rotateY(${maju ? -110 : 110}deg)`}],
+      {duration:1100, easing:'cubic-bezier(.6,0,.4,1)', fill:'forwards'}).onfinish = () => l.remove();
+  };
+  // geser jari untuk ganti halaman
+  let x = 0, y = 0;
+  buku.addEventListener('touchstart', e => { x = e.touches[0].clientX; y = e.touches[0].clientY; }, {passive:true});
+  buku.addEventListener('touchend', e => {
+    const dx = e.changedTouches[0].clientX - x, dy = e.changedTouches[0].clientY - y;
+    if (Math.abs(dx) > 60 && Math.abs(dx) > Math.abs(dy) * 1.5) go(hal + (dx < 0 ? 1 : -1));
+  });
+}
+</script>
+<style>
+.alam{position:relative;height:max(430px,58vh);border-radius:18px;overflow:hidden;background:linear-gradient(#bae6fd,#e0f2fe);border:3px solid #047857}
+.alam svg{position:absolute;inset:0;width:100%;height:100%}
+.alam .obj{position:absolute;translate:-50% -50%;background:none;padding:0;display:flex;flex-direction:column;align-items:center;font-size:36px;animation:pop .6s backwards}
+.alam small{font-size:10px;color:#064e3b;background:#fffd;border-radius:8px;padding:1px 5px;white-space:nowrap}
+</style>
+<script>
+{
+  const BIO = [['🌾','Padi','Tanaman utama di sawah. Padi membuat makanannya sendiri (produsen) dan menjadi makanan belalang serta tikus.','padi'],
+    ['🌳','Pohon','Menghasilkan oksigen, memberi keteduhan, menahan tanah, dan menjadi tempat burung bersarang.'],
+    ['🌿','Rumput','Tumbuh di pematang dan menjadi makanan serangga.'],['🦗','Belalang','Memakan daun padi (konsumen I) dan dimangsa katak.','belalang'],
+    ['🐭','Tikus','Memakan padi dan dimangsa ular atau burung hantu.','tikus'],['🐸','Katak','Memakan belalang (konsumen II) dan membantu mengendalikan serangga.','katak'],
+    ['🐟','Ikan','Hidup di air sawah dan memakan jentik nyamuk serta tumbuhan air kecil.'],['🐍','Ular','Memangsa katak dan tikus (konsumen III).','ular'],
+    ['🐦','Burung','Sebagian memakan serangga, sebagian memakan biji padi.'],['🦅','Elang','Pemangsa puncak yang dapat memakan ular dan katak.','elang'],
+    ['🦉','Burung Hantu','Berburu tikus pada malam hari sehingga membantu petani.','burungHantu'],['🍄','Jamur','Pengurai sisa makhluk hidup menjadi zat hara.','pengurai']];
+  const ABIO = [['☀️','Matahari','Sumber energi bagi padi dan tumbuhan lain untuk berfotosintesis.'],
+    ['💨','Udara','Menyediakan oksigen untuk bernapas dan karbon dioksida untuk fotosintesis.'],
+    ['💧','Air','Dibutuhkan padi untuk tumbuh dan menjadi tempat hidup ikan.'],
+    ['🟫','Tanah','Tempat akar padi tumbuh, sumber zat hara, dan rumah bagi cacing.'],
+    ['🪨','Batu','Menahan tepi saluran air dan menjadi tempat berlindung hewan kecil.']];
+  const grid = document.getElementById('componentGrid'), info = document.getElementById('componentInfo');
+  grid.replaceChildren();
+  document.getElementById('tab-biotik').parentElement.remove();
+  [['Biotik (makhluk hidup)', BIO], ['Abiotik (benda tak hidup)', ABIO]].forEach(([judul, daftar]) => {
+    const h = document.createElement('h3');
+    h.textContent = judul; h.style.cssText = 'grid-column:1/-1;margin:8px 0 0';
+    grid.appendChild(h);
+    daftar.forEach(([ikon, nama, teks, adegan], i) => {
+      const b = document.createElement('button');
+      b.className = 'kartu pop'; b.style.animationDelay = i * .15 + 's';
+      b.innerHTML = `<big><i class="a">${ikon}</i></big>${nama}`;
+      b.onclick = () => { info.textContent = `${ikon} ${nama}: ${teks}`; buka3d(ikon, nama, teks, adegan); };
+      grid.appendChild(b);
+    });
+  });
+  // ketukan pada gambar ekosistem memakai penjelasan yang sama
+  document.querySelectorAll('.alam .obj').forEach(o => {
+    const item = [...BIO, ...ABIO].find(x => x[1] === o.querySelector('small').textContent);
+    o.removeAttribute('onclick');
+    o.onclick = () => buka3d(item[0], item[1], item[2], item[3]);
+  });
+  window.DAFTAR = [...BIO, ...ABIO].map(x => x[1]);
+}
+</script>
+<style>
+.alam{height:max(500px,66vh);border:6px solid #92400e;box-shadow:0 8px 20px #0005,inset 0 0 0 3px #fde68a}
+.alam .obj i{filter:drop-shadow(0 5px 3px #0007);font-size:40px}
+.alam small{font-weight:800;border:1.5px solid #047857;background:#fff}
+.awan{animation:awan 9s ease-in-out infinite alternate}@keyframes awan{from{transform:translateX(-25px)}to{transform:translateX(35px)}}
+.padi{animation:ayun 2.6s ease-in-out infinite alternate}@keyframes ayun{from{transform:rotate(-7deg)}to{transform:rotate(7deg)}}
+.sinar{transform-origin:302px 55px;animation:putar 14s linear infinite}
+.riak{animation:riak 2s ease-in-out infinite alternate}@keyframes riak{from{transform:translateX(-7px);opacity:.3}to{transform:translateX(7px);opacity:1}}
+</style>
+</body></html>
